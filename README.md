@@ -1,6 +1,6 @@
 # Sami Nakib
 
-Je lis la géopolitique dans les données : commerce, discours politique, cartes et infographies, en Python. Élève ingénieur à CY Tech.
+Je lis la géopolitique dans les données : commerce, discours politique, cartes et infographies, en Python. (Sciences Po - CY Tech)
 
 ## Dépôts publics
 
