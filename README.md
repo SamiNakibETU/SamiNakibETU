@@ -1,6 +1,6 @@
 # Sami Nakib
 
-Élève ingénieur à CY Tech. Je travaille sur les données économiques et le discours politique, en Python.
+Je lis la géopolitique dans les données : commerce, discours politique, cartes et infographies, en Python. Élève ingénieur à CY Tech.
 
 ## Dépôts publics
 
